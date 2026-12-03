@@ -60,6 +60,8 @@ Documento de especificação de requisitos funcionais (RF) e não funcionais (RN
 * **Prioridade:** Should
 * **Critério de Aceitação:** Dado que a capacidade máxima global do ginásio é de 100 pessoas e já existem 100 membros com check-in ativo, quando o Rececionista tenta registar o check-in do 101.º membro (mesmo com plano "Ativo"), então o sistema recusa a entrada e informa que a lotação máxima global do ginásio foi atingida.
 
+---
+
 ### Módulo 3: Aulas de Grupo e Listas de Espera
 
 #### RF09 — Criação de Sessão de Aula de Grupo no Mapa Semanal
