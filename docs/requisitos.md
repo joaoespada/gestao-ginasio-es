@@ -34,7 +34,7 @@ Documento de especificação de requisitos funcionais (RF) e não funcionais (RN
 
 ---
 
-### Módulo 2: Controlo de Acessos e Lotação do Espaço
+## Módulo 2: Controlo de Acessos e Lotação do Espaço
 
 #### RF05 — Registo e Validação de Check-in
 * **Descrição:** O sistema deve validar o identificador do membro no momento do check-in, autorizando a entrada apenas se a subscrição estiver no estado "Ativo" e se a hora atual estiver dentro da faixa horária permitida pelo seu plano, permitindo assim ao Rececionista registar a entrada (Check-in) desse membro, incrementando a lotação atual em 1.
@@ -62,7 +62,7 @@ Documento de especificação de requisitos funcionais (RF) e não funcionais (RN
 
 ---
 
-### Módulo 3: Aulas de Grupo e Listas de Espera
+## Módulo 3: Aulas de Grupo e Listas de Espera
 
 #### RF09 — Criação de Sessão de Aula de Grupo no Mapa Semanal
 - **Descrição:** O sistema deve permitir ao Personal Trainer agendar uma sessão de aula de grupo no mapa semanal, especificando o nome da modalidade, data, hora de início, duração em minutos, sala e lotação máxima de participantes.
