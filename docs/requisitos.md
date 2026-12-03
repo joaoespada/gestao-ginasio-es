@@ -113,3 +113,4 @@ Documento de especificação de requisitos funcionais (RF) e não funcionais (RN
 - **Descrição:** O sistema deve restringir o acesso às funcionalidades de gestão e consulta de dados conforme o perfil autenticado (Membro, Rececionista, Personal Trainer, Gestor) e utilizar exclusivamente dados fictícios em todos os ambientes de desenvolvimento, testes e demonstração, garantindo zero exposição de dados pessoais reais.
 - **Prioridade:** Must
 - **Critério de Verificação:** Execução de testes de autorização verificando que um utilizador autenticado com perfil "Membro" recebe erro de acesso negado ao tentar aceder às rotas/operações de configuração de planos ou alteração de estado de outros membros, e auditoria ao repositório confirmando 0 registos reais.
+
