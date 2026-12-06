@@ -30,7 +30,7 @@ Documento de especificação de requisitos funcionais (RF) e não funcionais (RN
 * **Descrição:** O sistema deve permitir ao Membro e ao Rececionista consultar o histórico cronológico de entradas (check-in) e saídas (check-out) efetuadas pelo membro nos últimos 90 dias.
 * **Fonte:** Membro / Cliente (`visao_e_ambito.md`)
 * **Prioridade:** Could
-* **Critério de Aceitação:** Dado que o Membro "Ana Sousa" efetuou 3 entradas nos últimos 30 dias, quando acede à sua área de histórico de acessos, então o sistema apresenta os 3 registos ordenados do mais recente para o mais antigo com data, hora de entrada e hora de saída.
+* **Critério de Aceitação:** Dado que um Membro efetuou 3 entradas nos últimos 30 dias, quando acede à sua área de histórico de acessos, então o sistema apresenta os 3 registos ordenados do mais recente para o mais antigo com data, hora de entrada e hora de saída.
 
 ---
 
@@ -40,7 +40,7 @@ Documento de especificação de requisitos funcionais (RF) e não funcionais (RN
 * **Descrição:** O sistema deve validar o identificador do membro no momento do check-in, autorizando a entrada apenas se a subscrição estiver no estado "Ativo" e se a hora atual estiver dentro da faixa horária permitida pelo seu plano, permitindo assim ao Rececionista registar a entrada (Check-in) desse membro, incrementando a lotação atual em 1.
 * **Fonte:** Rececionista / Gestor do Ginásio (`visao_e_ambito.md`)
 * **Prioridade:** Must
-* **Critério de Aceitação:** Dado que o Membro "Ana Sousa" possui subscrição "Ativa" no plano "Off-Peak" (07h00–17h00), quando o Rececionista submete o seu check-in às 18h15, então o sistema recusa a entrada, não incrementa a lotação do ginásio e apresenta a mensagem "Acesso recusado: horário fora dos limites do plano Off-Peak".
+* **Critério de Aceitação:** Dado que um Membro possui subscrição "Ativa" no plano "Off-Peak" (07h00–17h00), quando o Rececionista submete o seu check-in às 18h15, então o sistema recusa a entrada, não incrementa a lotação do ginásio e apresenta a mensagem "Acesso recusado: horário fora dos limites do plano Off-Peak".
 
 #### RF06 — Registo de Check-out de Membro
 * **Descrição:** O sistema deve permitir ao Rececionista registar a saída (check-out) de um membro que se encontre atualmente dentro do ginásio, registando a hora de saída e decrementando a lotação atual em 1 unidade.
@@ -68,7 +68,7 @@ Documento de especificação de requisitos funcionais (RF) e não funcionais (RN
 - **Descrição:** O sistema deve permitir ao Personal Trainer agendar uma sessão de aula de grupo no mapa semanal, especificando o nome da modalidade, data, hora de início, duração em minutos, sala e lotação máxima de participantes.
 - **Fonte:** Personal Trainer (`visao_e_ambito.md`)
 - **Prioridade:** Must
-- **Critério de Aceitação:** Dado que a Personal Trainer "Sara Martins" preenche uma nova sessão de "Indoor Cycling" para terça-feira às 18h30, com duração de 45 minutos, na Sala 1 e lotação máxima de 15 vagas, quando submete o agendamento, então a aula fica visível no mapa semanal para reserva pelos membros.
+- **Critério de Aceitação:** Dado que um Personal Trainer preenche uma nova sessão de "Indoor Cycling" para terça-feira às 18h30, com duração de 45 minutos, na Sala 1 e lotação máxima de 15 vagas, quando submete o agendamento, então a aula fica visível no mapa semanal para reserva pelos membros.
 
 #### RF10 — Reserva de Vaga em Aula de Grupo com Janela de 48 Horas
 - **Descrição:** O sistema deve permitir a um Membro com subscrição "Ativa" e plano com acesso a aulas reservar uma vaga numa sessão de aula de grupo, desde que existam vagas disponíveis, o membro ainda não esteja inscrito nessa sessão e faltem 48 horas ou menos para o início da aula.
