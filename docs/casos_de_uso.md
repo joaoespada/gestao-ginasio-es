@@ -1,6 +1,6 @@
 # Casos de Utilização — Sistema de Gestão de Ginásio
 
-Modelação conceptual comportamental em **UML** (diagrama em texto **PlantUML** e especificação estruturada) dos **5 casos de utilização principais** do sistema, derivados dos intervenientes e requisitos definidos em `docs/stakeholders.md` e `docs/requisitos.md`.
+Modelação conceptual comportamental em **UML** (diagrama em texto **Mermaid** e especificação estruturada) dos **5 casos de utilização principais** do sistema, derivados dos intervenientes e requisitos definidos em `docs/stakeholders.md` e `docs/requisitos.md`.
 
 ---
 
@@ -13,7 +13,7 @@ Modelação conceptual comportamental em **UML** (diagrama em texto **PlantUML**
 
 ---
 
-## 2. Diagrama de Casos de Utilização (PlantUML)
+## 2. Diagrama de Casos de Utilização (Mermaid)
 
 ```mermaid
 flowchart LR
@@ -72,7 +72,9 @@ flowchart LR
   * **2a. Faixa horária inválida (hora de fim anterior ou igual à de início):** O sistema recusa a gravação do plano e solicita a correção do intervalo horário.
   * **4a. Atualização da capacidade máxima global:** O Gestor altera o limite máximo de lotação simultânea do ginásio; o sistema aplica o novo limite às validações de check-in seguintes.
 * **Pós-condições:** As regras horárias dos planos e o limite global de lotação ficam ativos e disponíveis para validação operacional.
-* **Requisitos Relacionados:** `RF03`, `RF07`, `RF08`, `RNF04`
+* **Requisitos Relacionados:** `RF03`, `RF07`, `RF08`, `RNF04`.
+
+---
 
 ### UC03 — Registar Acessos (Check-in / Check-out)
 * **Objetivo:** Validar a elegibilidade de entrada de um membro (estado ativo, horário do plano e lotação global), registar entradas/saídas ao balcão e permitir a consulta do histórico de presenças.
