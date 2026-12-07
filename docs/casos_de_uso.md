@@ -15,31 +15,28 @@ Modelação conceptual comportamental em **UML** (diagrama em texto **PlantUML**
 
 ## 2. Diagrama de Casos de Utilização (PlantUML)
 
-plantuml
-@startuml
-left to right direction
+```mermaid
+flowchart LR
+    Rec["Rececionista"]
+    Gestor["Gestor do Ginásio"]
+    PT["Personal Trainer"]
+    Membro["Membro"]
 
-actor "Rececionista" as Rec
-actor "Gestor do Ginásio" as Gestor
-actor "Personal Trainer" as PT
-actor "Membro" as Membro
+    subgraph Sistema["Sistema de Gestão de Ginásio"]
+        UC01(["UC01: Gerir Membros e Subscrições"])
+        UC02(["UC02: Configurar Planos e Lotação Global"])
+        UC03(["UC03: Registar Acessos (Check-in / Check-out)"])
+        UC04(["UC04: Gerir Sessões de Aulas de Grupo"])
+        UC05(["UC05: Reservar e Gerir Aulas de Grupo"])
+    end
 
-rectangle "Sistema de Gestão de Ginásio" {
-  usecase "UC01: Gerir Membros e Subscrições" as UC01
-  usecase "UC02: Configurar Planos e Lotação Global" as UC02
-  usecase "UC03: Registar Acessos (Check-in / Check-out)" as UC03
-  usecase "UC04: Gerir Sessões de Aulas de Grupo" as UC04
-  usecase "UC05: Reservar e Gerir Aulas de Grupo" as UC05
-}
-
-Rec -- UC01
-Rec -- UC03
-Gestor -- UC02
-PT -- UC04
-Membro -- UC05
-Membro -- UC03 : <<consulta histórico>>
-@enduml
-
+    Rec --- UC01
+    Rec --- UC03
+    Gestor --- UC02
+    PT --- UC04
+    Membro --- UC05
+    Membro -. "«consulta histórico»" .- UC03
+```
 
 ---
 
