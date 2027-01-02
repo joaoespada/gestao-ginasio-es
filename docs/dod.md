@@ -1,10 +1,15 @@
-# Definition of Done (DoD)
+# Definition of Done (DoD) — Projeto de Gestão de Ginásio
 
-Uma história de utilizador ou incremento só é considerado **concluído (Done)** quando cumpre cumulativamente todos os seguintes critérios:
+Uma tarefa, história de utilizador ou artefacto só é considerado **Concluído (Done)** quando cumprir cumulativamente todos os critérios abaixo:
 
-1. **Critérios de Aceitação Cumpridos:** Todos os cenários definidos (Dado / Quando / Então) para a história foram validados sem erros.
-2. **Testes Automatizados a Passar:** Os casos de teste unitários e de integração desenhados previamente pelo grupo estão implementados e passam a 100%.
-3. **Revisão Humana do Código da IA:** Todo o código gerado com apoio de ferramentas de IA foi lido, compreendido e validado por um elemento do grupo, garantindo ausência de bibliotecas inexistentes, código morto ou falhas de segurança.
-4. **Revisão por Pares (Pull Request):** A alteração entrou no ramo principal (`main`) através de um *Pull Request* revisto e aprovado por pelo menos outro elemento da equipa.
-5. **Rastreabilidade e Documentação Atualizadas:** A matriz de rastreabilidade, os registos de interações relevantes com a IA e a documentação técnica em `docs/` refletem o estado atual do sistema.
-6. **Conformidade com Regras de Dados:** Nenhum dado pessoal real ou segredo/chave de API foi incluído no código, nos testes ou nos *prompts* registados.
+## 1. Critérios Gerais (Documentação e Controlo de Versões)
+* [ ] Todo o trabalho foi desenvolvido numa *branch* dedicada (sem *commits* diretos na `main`) e integrado via **Pull Request** revisto por pelo menos um colega do grupo.
+* [ ] Os *commits* foram efetuados a partir da conta Git individual do respetivo autor.
+* [ ] A documentação em Markdown (`docs/`) encontra-se atualizada, sem erros de sintaxe e com todos os diagramas Mermaid a renderizar corretamente no GitHub.
+* [ ] A matriz de rastreabilidade (`docs/rastreabilidade.md`) reflete a ligação atualizada entre requisitos, desenho, código e casos de teste.
+
+## 2. Critérios de Código e Qualidade (A partir da E4)
+* [ ] O código implementado respeita a arquitetura em camadas (`docs/arquitetura.md`) e os nomes das entidades/operações definidas em `docs/desenho/classes.md`.
+* [ ] Todos os critérios de aceitação da história e as regras de negócio aplicáveis (`RN01`–`RN08`) estão implementados e validados no backend (`.NET`).
+* [ ] Os testes automatizados (`xUnit` no backend e testes de interface/integração) passam a 100%, cobrindo partições de equivalência e valores-limite definidos em `docs/plano_testes.md`.
+* [ ] A aplicação compila e arranca sem erros (`dotnet run` no backend e `npm run dev` no frontend React) utilizando apenas dados fictícios (`RNF04`).
